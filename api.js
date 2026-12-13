@@ -28,7 +28,7 @@
     constructor(options) {
       this.baseUrl = String(options.baseUrl || '').replace(/\/+$/, '');
       this.getToken = options.getToken || function () { return null; };
-      this.timeoutMs = options.timeoutMs || 20000;
+      this.timeoutMs = options.timeoutMs || 30000;
     }
 
     async request(path, options) {
