@@ -7,8 +7,8 @@
  * RELAY_URL        : Render에 배포한 릴레이 주소 (끝의 / 는 빼고)
  */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "",
-  RELAY_URL: "",
+  GOOGLE_CLIENT_ID: "1014720905242-62gaip6bj8ierir8doa48o0f3lfj2gd0.apps.googleusercontent.com",
+  RELAY_URL: "https://ai-office-relay-utna.onrender.com",
   OFFICE_POLL_MS: 25000,
   CHAT_POLL_MS: 28000
 };
